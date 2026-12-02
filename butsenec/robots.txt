@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://99sitefast-ai.github.io/sites/butsenec/sitemap.xml
